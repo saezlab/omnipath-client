@@ -10,6 +10,11 @@
 Python client for the [OmniPath](https://omnipathdb.org/) molecular biology
 prior-knowledge web API.
 
+> [!NOTE]
+> **OmniPath is an approved [de.NBI](https://www.denbi.de/) service.**
+> Your feedback matters! Please help us improve by taking our
+> [short user survey](https://www.surveymonkey.de/r/denbi-service?sc=hd-hub&tool=omnipath).
+
 ## Features
 
 - One-call **`lookup()`** and **`related()`** helpers that resolve
